@@ -61,7 +61,7 @@ alias:
     <div class="media-content">
       <div class="content">
         <p>
-          <a href="https://www.yt-blog.top/">Fgaoxing</a>
+          <a href="https://blog.fgx0.cn/">Fgaoxing</a>
           <br>一个少年的博客。
         </p>
       </div>
